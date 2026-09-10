@@ -1,6 +1,6 @@
-# ionos-billing-api-tests
-IONOS Public Billing API
-IONOS Billing API Automation – Test Execution Guide(ReadMe)
+# billing-api-tests
+Public Billing API
+Billing API Automation – Test Execution Guide(ReadMe)
 1. Prerequisites
 Before running the tests, make sure the following are installed on your system:
 1.	Node.js (v18+ recommended)
@@ -10,9 +10,9 @@ Check installation:
 4.	Git
 Check installation:
 5.	git --version
-6.	Access to IONOS API
+6.	Access to API
 o	Valid username and password for authentication
-o	Access to IONOS endpoints such as /billing/v3/contracts, /billing/v3/invoices, /evnGet, /trafficGet, etc.
+o	Access to endpoints such as /billing/v3/contracts, /billing/v3/invoices, /evnGet, /trafficGet, etc.
 2. Clone the Repository
 Clone your GitHub repository to your local machine:
 git clone <GITHUB_REPO_URL>
